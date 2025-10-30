@@ -1,0 +1,14 @@
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\obj\Debug\net8.0\LatypovaHW.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\obj\Debug\net8.0\LatypovaHW.AssemblyInfoInputs.cache
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\obj\Debug\net8.0\LatypovaHW.AssemblyInfo.cs
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\obj\Debug\net8.0\LatypovaHW.csproj.CoreCompileInputs.cache
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\bin\Debug\net8.0\LatypovaHW.exe
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\bin\Debug\net8.0\LatypovaHW.deps.json
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\bin\Debug\net8.0\LatypovaHW.runtimeconfig.json
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\bin\Debug\net8.0\LatypovaHW.dll
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\bin\Debug\net8.0\LatypovaHW.pdb
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\obj\Debug\net8.0\LatypovaHW.dll
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\obj\Debug\net8.0\refint\LatypovaHW.dll
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\obj\Debug\net8.0\LatypovaHW.pdb
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\obj\Debug\net8.0\LatypovaHW.genruntimeconfig.cache
+C:\Users\kiril\source\repos\SeventhHW\LatypovaHW\obj\Debug\net8.0\ref\LatypovaHW.dll

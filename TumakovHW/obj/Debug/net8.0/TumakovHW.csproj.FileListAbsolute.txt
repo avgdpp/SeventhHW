@@ -1,0 +1,14 @@
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\obj\Debug\net8.0\TumakovHW.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\obj\Debug\net8.0\TumakovHW.AssemblyInfoInputs.cache
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\obj\Debug\net8.0\TumakovHW.AssemblyInfo.cs
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\obj\Debug\net8.0\TumakovHW.csproj.CoreCompileInputs.cache
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\bin\Debug\net8.0\TumakovHW.exe
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\bin\Debug\net8.0\TumakovHW.deps.json
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\bin\Debug\net8.0\TumakovHW.runtimeconfig.json
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\bin\Debug\net8.0\TumakovHW.dll
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\bin\Debug\net8.0\TumakovHW.pdb
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\obj\Debug\net8.0\TumakovHW.dll
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\obj\Debug\net8.0\refint\TumakovHW.dll
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\obj\Debug\net8.0\TumakovHW.pdb
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\obj\Debug\net8.0\TumakovHW.genruntimeconfig.cache
+C:\Users\kiril\source\repos\SeventhHW\TumakovHW\obj\Debug\net8.0\ref\TumakovHW.dll

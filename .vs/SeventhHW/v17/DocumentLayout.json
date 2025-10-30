@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1940C5BA-107D-4ECB-879D-8E352D1FAD2F}|LatypovaHW\\LatypovaHW.csproj|c:\\users\\kiril\\source\\repos\\seventhhw\\latypovahw\\conpany\\tasks\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1940C5BA-107D-4ECB-879D-8E352D1FAD2F}|LatypovaHW\\LatypovaHW.csproj|solutionrelative:latypovahw\\conpany\\tasks\\tasks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1940C5BA-107D-4ECB-879D-8E352D1FAD2F}|LatypovaHW\\LatypovaHW.csproj|c:\\users\\kiril\\source\\repos\\seventhhw\\latypovahw\\conpany\\workers\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1940C5BA-107D-4ECB-879D-8E352D1FAD2F}|LatypovaHW\\LatypovaHW.csproj|solutionrelative:latypovahw\\conpany\\workers\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1940C5BA-107D-4ECB-879D-8E352D1FAD2F}|LatypovaHW\\LatypovaHW.csproj|c:\\users\\kiril\\source\\repos\\seventhhw\\latypovahw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1940C5BA-107D-4ECB-879D-8E352D1FAD2F}|LatypovaHW\\LatypovaHW.csproj|solutionrelative:latypovahw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1940C5BA-107D-4ECB-879D-8E352D1FAD2F}|LatypovaHW\\LatypovaHW.csproj|c:\\users\\kiril\\source\\repos\\seventhhw\\latypovahw\\conpany\\tasks\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1940C5BA-107D-4ECB-879D-8E352D1FAD2F}|LatypovaHW\\LatypovaHW.csproj|solutionrelative:latypovahw\\conpany\\tasks\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1940C5BA-107D-4ECB-879D-8E352D1FAD2F}|LatypovaHW\\LatypovaHW.csproj|c:\\users\\kiril\\source\\repos\\seventhhw\\latypovahw\\conpany\\workers\\jobtitle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1940C5BA-107D-4ECB-879D-8E352D1FAD2F}|LatypovaHW\\LatypovaHW.csproj|solutionrelative:latypovahw\\conpany\\workers\\jobtitle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\LatypovaHW\\Conpany\\Workers\\Worker.cs",
+              "RelativeDocumentMoniker": "LatypovaHW\\Conpany\\Workers\\Worker.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\LatypovaHW\\Conpany\\Workers\\Worker.cs",
+              "RelativeToolTip": "LatypovaHW\\Conpany\\Workers\\Worker.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBgAAACrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:24:29.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\LatypovaHW\\Conpany\\Tasks\\Status.cs",
+              "RelativeDocumentMoniker": "LatypovaHW\\Conpany\\Tasks\\Status.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\LatypovaHW\\Conpany\\Tasks\\Status.cs",
+              "RelativeToolTip": "LatypovaHW\\Conpany\\Tasks\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:31:14.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JobTitle.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\LatypovaHW\\Conpany\\Workers\\JobTitle.cs",
+              "RelativeDocumentMoniker": "LatypovaHW\\Conpany\\Workers\\JobTitle.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\LatypovaHW\\Conpany\\Workers\\JobTitle.cs",
+              "RelativeToolTip": "LatypovaHW\\Conpany\\Workers\\JobTitle.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:27:14.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\LatypovaHW\\Program.cs",
+              "RelativeDocumentMoniker": "LatypovaHW\\Program.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\LatypovaHW\\Program.cs",
+              "RelativeToolTip": "LatypovaHW\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:05:03.397Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tasks.cs",
+              "DocumentMoniker": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\LatypovaHW\\Conpany\\Tasks\\Tasks.cs",
+              "RelativeDocumentMoniker": "LatypovaHW\\Conpany\\Tasks\\Tasks.cs",
+              "ToolTip": "C:\\Users\\kiril\\source\\repos\\SeventhHW\\LatypovaHW\\Conpany\\Tasks\\Tasks.cs",
+              "RelativeToolTip": "LatypovaHW\\Conpany\\Tasks\\Tasks.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwCYAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T16:37:31.756Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
